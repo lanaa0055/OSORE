@@ -1,0 +1,505 @@
+/* Основные настройки */
+/* Общие настройки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0c0812;
+    color: #eee5f7;
+    font-family: Arial, sans-serif;
+}
+
+/* Верхнее меню */
+header {
+    padding: 25px 8%;
+    background: #130d1c;
+    border-bottom: 1px solid #4b3263;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+}
+
+nav a {
+    color: #d9baff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    text-shadow: 0 0 12px #bd83ff;
+}
+
+/* Главный экран */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 90px;
+    letter-spacing: 18px;
+    color: #c99aff;
+    text-shadow: 0 0 15px #9b55e8, 0 0 35px #7835bd;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #b9a9c9;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+/* Кнопка */
+.hero-button {
+    padding: 14px 30px;
+    border: 1px solid #b783e8;
+    border-radius: 5px;
+    color: #e4caff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #8c55b5;
+    color: white;
+    box-shadow: 0 0 20px #a76be8;
+}
+
+/* Раздел об игре */
+.about {
+    padding: 100px 15%;
+    text-align: center;
+    background: #140c1e;
+}
+
+.about h2 {
+    font-size: 38px;
+    color: #c99aff;
+    margin-bottom: 40px;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 1px solid #4b3263;
+    border-radius: 12px;
+   background: transparent;
+box-shadow: none;
+}
+
+.about-content p {
+    color: #d0c2dc;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Раздел персонажей */
+.characters {
+    padding: 90px 8%;
+    text-align: center;
+  background: #160d20;
+color: #eee5f7;
+}
+
+.characters h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-style: italic;
+    margin-bottom: 40px;
+    color: #e8c5ff;
+}
+
+.characters-subtitle {
+    margin-bottom: 50px;
+    color: #705b80;
+    font-size: 18px;
+}
+
+/* Главные персонажи */
+.main-characters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+    max-width: 950px;
+    margin: 0 auto 50px;
+}
+
+/* Второстепенные персонажи */
+.other-characters {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* Адаптация для небольших экранов */
+@media (max-width: 800px) {
+    .other-characters {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main-characters {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 500px) {
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .other-characters {
+        grid-template-columns: 1fr;
+    }
+}
+/* ===== ПЕРСОНАЖИ OSORE ===== */
+
+.main-characters,
+.other-characters {
+display: flex;
+justify-content: center;
+align-items: flex-end;
+flex-wrap: wrap;
+gap: 35px;
+margin: 35px auto;
+}
+
+.character-card {
+width: 230px;
+padding: 15px;
+text-align: center;
+background: rgba(65, 43, 78, 0.45);
+border: 1px solid rgba(190, 145, 220, 0.25);
+border-radius: 18px;
+transition: 0.3s ease;
+}
+
+.character-card img {
+width: 100%;
+height: 270px;
+object-fit: contain;
+background: transparent;
+transition: 0.3s ease;
+}
+
+.character-card:hover {
+transform: translateY(-8px);
+box-shadow: 0 0 25px rgba(166, 112, 210, 0.35);
+}
+
+.character-card:hover img {
+transform: scale(1.06);
+}
+
+.character-card h3 {
+color: #e5c9ff;
+font-size: 21px;
+margin: 12px 0 5px;
+}
+
+.character-card p {
+color: #c5b1d4;
+font-size: 14px;
+}
+.hero-art {
+    position: absolute;
+    inset: 0;
+
+    background-image: url("images/osore-banner.png");
+    background-size: 100% auto;
+   background-position: center top;
+transform: translateY(60px); 
+    background-repeat: no-repeat;
+opacity: 0.85;
+    z-index: 0;
+   filter: contrast(1) saturate(1);
+}
+
+.hero-content {
+    position: absolute;
+    z-index: 1;
+    top: 8%;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.hero-content h1 {
+    color: #ffffff;
+    text-shadow:
+        0 0 12px rgba(235, 210, 255, 1),
+        0 0 30px rgba(190, 130, 255, 0.9);
+}
+
+.hero-content p {
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(220, 190, 255, 0.9);
+}
+.hero-art::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        transparent 30%,
+        rgba(80, 45, 105, 0.5) 45%,
+        rgba(40, 20, 60, 0.9) 75%,
+        #160d20 100%
+    );
+}
+    
+
+.hero-content h1 {
+    display: inline-block;
+    position: relative;
+}
+
+.hero-content h1::before {
+    content: "";
+    position: absolute;
+    width: 125%;
+    height: 115%;
+    left: -12.5%;
+    top: -5%;
+    border: 1px solid rgba(235, 195, 255, 0.8);
+    border-radius: 50%;
+    transform: rotate(-8deg);
+    box-shadow: 0 0 12px rgba(210, 150, 255, 0.4);
+}
+
+.hero-content h1::after {
+    content: "✦";
+    position: absolute;
+    right: -45px;
+    top: 0;
+    font-size: 38px;
+    color: #fff0ff;
+    animation: starLight 2s ease-in-out infinite alternate;
+}
+
+@keyframes starGlow {
+    from {
+        opacity: 0.55;
+        transform: scale(0.85);
+    }
+    to {
+        opacity: 1;
+    }
+}
+nav a,
+.hero-content h1,
+.hero-content p,
+.hero-button,
+.about h2 {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.hero-content h1 {
+    font-size: 110px;
+    font-weight: 600;
+    font-style: italic;
+    letter-spacing: 5px;
+}
+
+.about h2 {
+    font-size: 48px;
+    font-style: italic;
+    color: #e8c5ff;
+}
+@keyframes starLight {
+    from {
+        text-shadow: 0 0 5px #e7baff;
+        opacity: 0.6;
+    }
+    to {
+        text-shadow: 0 0 20px #e7baff, 0 0 30px #c77aff;
+        opacity: 1;
+    }
+}
+.about h2 {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.about h2::before,
+.about h2::after {
+    content: "✦";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 120px;
+    height: 30px;
+    font-size: 20px;
+    color: #f5dcff;
+    text-shadow: 0 0 10px #d9a5ff, 0 0 20px #c77aff;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #d9a5ff,
+        transparent
+    ) center / 100% 1px no-repeat;
+}
+.characters h2 {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.characters h2::before,
+.characters h2::after {
+    content: "✦";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 120px;
+    height: 30px;
+    font-size: 20px;
+    color: #f5dcff;
+    text-shadow: 0 0 10px #d9a5ff, 0 0 20px #c77aff;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #d9a5ff,
+        transparent
+    ) center / 100% 1px no-repeat;
+}
+
+/* Возвращаем крупный размер главных персонажей */
+.main-characters .character-card img {
+    height: 460px;
+}
+.character-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(166, 112, 210, 0.35);
+}
+/* Раздел игры */
+.game {
+    position: relative;
+   padding: 120px 10%;
+min-height: 650px; 
+    text-align: center;
+    background-image:
+        linear-gradient(
+            to bottom,
+            rgba(22, 13, 32, 0.15),
+            rgba(22, 13, 32, 0.75)
+        ),
+        url("images/osore-game-banner.png");
+    background-size: cover;
+    background-position: left center;
+    background-repeat: no-repeat;
+    color: #eee5f7;
+    display: flex;
+flex-direction: column;
+align-items: flex-end;
+}
+/* Галерея OSORE */
+.gallery {
+    padding: 90px 8%;
+    text-align: center;
+    background: #160d20;
+}
+
+.gallery h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-style: italic;
+    color: #e8c5ff;
+    margin-bottom: 40px;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid rgba(190, 145, 220, 0.3);
+    transition: 0.3s ease;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 20px rgba(166, 112, 210, 0.4);
+}
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+.game-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #d8b8f5;
+}
+
+.game-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-style: italic;
+    color: #d0c2dc;
+    letter-spacing: 0.5px;
+}

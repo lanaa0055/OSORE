@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSORE — официальный сайт игры</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="#home">Главная</a>
+            <a href="#about">Об игре</a>
+            <a href="#characters">Персонажи</a>
+            <a href="#game">Играть</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+
+            <div class="hero-art"></div>
+
+            <div class="hero-content">
+                <h1>OSORE</h1>
+                <p>Мир, в котором тайны скрываются за каждым поворотом.</p>
+                <a href="#about" class="hero-button">Узнать больше</a>
+            </div>
+
+        </section>
+        <section id="about" class="about">
+            <h2>Об игре</h2>
+
+            <div class="about-content">
+                <p>
+                    OSORE — авторская визуальная новелла
+                    в жанре фэнтези и мистики.
+                    Это история, в которой переплетаются
+                    загадки, необычные события и судьбы персонажей.
+                </p>
+
+                <p>
+                    Познакомьтесь с миром OSORE,
+                    его героями и историей.
+                </p>
+            </div>
+        </section>
+        <!-- Раздел персонажей -->
+        <section id="characters" class="characters">
+
+            <h2>Персонажи</h2>
+            <p class="characters-subtitle">
+                Познакомьтесь с героями мира OSORE.
+            </p>
+
+            <!-- Главные персонажи -->
+            <div class="main-characters">
+
+                <article class="character-card">
+                    <img src="images/kori.png" alt="Кори">
+                    <h3>Кори</h3>
+                    <p>Главный персонаж</p>
+                </article>
+
+                <article class="character-card">
+                    <img src="images/sain.png" alt="Сайн">
+                    <h3>Сайн</h3>
+                    <p>Главный персонаж</p>
+                </article>
+
+            </div>
+
+            <!-- Второстепенные персонажи -->
+            <div class="other-characters">
+
+                <article class="character-card">
+                    <img src="images/rabenda.png" alt="Рабенда">
+                    <h3>Рабенда</h3>
+                </article>
+
+                <article class="character-card">
+                    <img src="images/yuro.png" alt="Юро">
+                    <h3>Юро</h3>
+                </article>
+
+                <article class="character-card">
+                    <img src="images/mirai.png" alt="Мирай">
+                    <h3>Мирай</h3>
+                </article>
+
+                <article class="character-card">
+                    <img src="images/juyo.png" alt="Джуё">
+                    <h3>Джуё</h3>
+                </article>
+
+                <article class="character-card">
+                    <img src="images/akayo.png" alt="Акайо">
+                    <h3>Акайо</h3>
+                </article>
+
+                <article class="character-card">
+                    <img src="images/jennifer.png" alt="Дженнифер">
+                    <h3>Дженнифер</h3>
+                </article>
+
+            </div>
+            <!-- Галерея -->
+            <section id="gallery" class="gallery">
+                <h2>Галерея</h2>
+
+                <div class="gallery-container">
+                    <img src="images/screenshot1.jpg" alt="Скриншот игры OSORE">
+                    <img src="images/screenshot2.jpg" alt="Скриншот игры OSORE">
+                    <img src="images/screenshot3.png" alt="Скриншот игры OSORE">
+                    <img src="images/screenshot4.png" alt="Скриншот игры OSORE">
+                    <img src="images/screenshot5.png" alt="Скриншот игры OSORE">
+                    <img src="images/screenshot6.png" alt="Скриншот игры OSORE">
+                    <img src="images/screenshot7.png" alt="Скриншот игры OSORE">
+                    <img src="images/screenshot8.png" alt="Скриншот игры OSORE">
+                    <img src="images/screenshot9.png" alt="Скриншот игры OSORE">
+                    <img src="images/screenshot10.png" alt="Скриншот игры OSORE">
+                </div>
+                <div class="lightbox" id="lightbox">
+                    <span class="lightbox-close">&times;</span>
+                    <img id="lightbox-img" src="" alt="Увеличенный скриншот">
+                </div>
+            </section>
+        </section>
+        <!-- Раздел игры -->
+        <section id="game" class="game">
+            <h2 class="game-title">Играть</h2>
+
+<p class="game-subtitle">
+    Погрузитесь в загадочный мир OSORE...
+</p>
+
+            <div class="game-frame">
+                <iframe src="https://itch.io/embed/2865023" width="552" height="167" frameborder="0">
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <div id="lightbox" class="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightbox-img" src="" alt="">
+</div>
+</body>
+
